@@ -89,10 +89,6 @@ swift run faxina-cli          # o que a varredura acha, no terminal
 
 Quer contribuir? Veja [CONTRIBUTING.md](CONTRIBUTING.md).
 
-## Inspiração
-
-O conjunto de funções foi inspirado no [CleanUai](https://clean.oprimo.dev), um limpador pago. O Faxina é um projeto independente, escrito do zero: não tem ligação com o CleanUai e não usa código nem imagens dele.
-
 ## Licença
 
 [MIT](LICENSE)
