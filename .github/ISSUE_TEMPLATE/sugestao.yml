@@ -1,0 +1,14 @@
+name: Sugestão
+description: Uma ideia para o Faxina
+labels: [enhancement]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: O que você gostaria que o Faxina fizesse?
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Em que situação isso ajudaria?

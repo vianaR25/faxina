@@ -1,0 +1,20 @@
+name: Defeito
+description: Algo não funcionou
+labels: [bug]
+body:
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que aconteceu, e o que você esperava?
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Como repetir
+  - type: textarea
+    id: diagnostico
+    attributes:
+      label: Diagnóstico
+      description: Copie do Diagnóstico, nos Ajustes. Não inclui nomes de arquivos.
+      render: text
